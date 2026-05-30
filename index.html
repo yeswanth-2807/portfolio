@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Yeswanth B - Computer Science Engineering Student and aspiring Web Developer. Explore my skills, projects, and learning journey in Java and React.">
+  <meta name="keywords" content="Yeswanth B, Portfolio, Web Developer, CSE Student, HTML, CSS, JavaScript, Java Learner, React, Sri Shakthi Institute">
+  <meta name="author" content="Yeswanth B">
+  
+  <title>Yeswanth B | Portfolio</title>
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Dynamic Gradient Orbs Background -->
+  <div class="bg-gradients">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <header id="header">
+    <nav class="navbar">
+      <a href="#home" class="logo">
+        <span class="logo-box">YB</span>
+      </a>
+      
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+            <i class="fas fa-moon"></i>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-text reveal active">
+        <span class="tag">
+          🚀 CSE Student & Aspiring Web Developer
+        </span>
+        <h1>
+          Hello, I'm <span>Yeswanth B</span>
+        </h1>
+        <h2>
+          I am a <span class="typewriter" id="typewriter"></span>
+        </h2>
+        <p class="hero-description">
+I create clean, modern, and highly responsive web interfaces using HTML, CSS, JavaScript, and MongoDB for database management. I am currently learning React to build dynamic and interactive modern web applications.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">
+            View Projects <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn secondary">
+            Get in Touch
+          </a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/yeswanth-2807" target="_blank" rel="noopener noreferrer" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/yeswanth-b" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:yeswanth4108@gmail.com" class="email-link" title="Email Me">
+            <i class="far fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+      
+      <div class="hero-image reveal active">
+        <!-- Animated background scene -->
+        <div class="photo-bg-anim">
+          <div class="aurora aurora-1"></div>
+          <div class="aurora aurora-2"></div>
+          <div class="aurora aurora-3"></div>
+          <div class="tracer-ring"></div>
+          <div class="corner corner-tl"></div>
+          <div class="corner corner-tr"></div>
+          <div class="corner corner-bl"></div>
+          <div class="corner corner-br"></div>
+          <div class="tdot tdot-1"></div>
+          <div class="tdot tdot-2"></div>
+          <div class="tdot tdot-3"></div>
+          <div class="tdot tdot-4"></div>
+          <div class="tdot tdot-5"></div>
+          <div class="tdot tdot-6"></div>
+        </div>
+        <div class="avatar-container">
+          <img src="myphoto.png" alt="Yeswanth B" onerror="this.style.display='none';">
+          <div class="avatar-fallback">
+            <span class="initials">YB</span>
+            <span class="subtext">Developer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="reveal">
+    <div class="section-title">
+      <h2>About <span>Me</span></h2>
+      <p>Passionate about crafting pixel-perfect, clean, and interactive user experiences.</p>
+      <div class="section-divider"></div>
+    </div>
+    
+    <div class="about-grid">
+      <div class="about-intro-card">
+        <h3>Who I Am</h3>
+        <p>
+          I am a <strong>Computer Science Engineering student</strong> with a keen interest in frontend development and building sleek user interfaces. I love turning complex problems into simple, beautiful, and intuitive designs.
+        </p>
+        <p>
+          Currently, my core technologies are <strong>HTML5, CSS3, and JavaScript (ES6+)</strong>. To strengthen my backend foundation and software engineering concepts, I am actively learning <strong>Java</strong>, and my next major goal is to dive deep into <strong>React</strong> for component-driven web apps.
+        </p>
+      </div>
+
+      <div class="education-card">
+        <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+        <div class="timeline-item">
+          <h4>B.E. Computer Science and Engineering</h4>
+          <p class="institution">Sri Shakthi Institute of Engineering and Technology</p>
+          <span class="duration">Expected Graduation: 2028</span>
+        </div>
+      </div>
+
+      <div class="internship-card">
+        <h3><i class="fas fa-briefcase"></i> Internship</h3>
+        <div class="timeline-item">
+          <h4>Frontend / Web Development Intern</h4>
+          <p class="institution">Inpand Technologies</p>
+          <span class="duration">10-Day Intensive Internship</span>
+          <p class="internship-desc">
+            Completed an intensive 10-day web development internship where I learned real-world frontend development from the ground up — including <strong>HTML, CSS, and JavaScript</strong> — and applied those skills immediately by building this portfolio website entirely within the internship period.
+          </p>
+          <div class="internship-highlights">
+            <span><i class="fas fa-check-circle"></i> Responsive Web Pages</span>
+            <span><i class="fas fa-check-circle"></i> UI Development Concepts</span>
+            <span><i class="fas fa-check-circle"></i> Real-Time Project Workflow</span>
+            <span><i class="fas fa-check-circle"></i> Built This Portfolio</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="reveal">
+    <div class="section-title">
+      <h2>My <span>Skills</span></h2>
+      <p>The tech stack I can use .</p>
+      <div class="section-divider"></div>
+    </div>
+    
+    <div class="skills-grid">
+      <div class="skill-card">
+        <span class="skill-badge core">Core</span>
+        <i class="fab fa-html5"></i>
+        <h3>HTML5</h3>
+        <p>Semantic page structure, accessibility, and SEO-friendly layouts.</p>
+      </div>
+      
+      <div class="skill-card">
+        <span class="skill-badge core">Core</span>
+        <i class="fab fa-css3-alt"></i>
+        <h3>CSS3</h3>
+        <p>Modern UI styling, layouts (Grid/Flexbox), custom animations, and responsiveness.</p>
+      </div>
+      
+      <div class="skill-card">
+        <span class="skill-badge core">Core</span>
+        <i class="fab fa-js"></i>
+        <h3>JavaScript</h3>
+        <p>Dynamic behaviors, modern ES6+, DOM manipulation, and API integrations.</p>
+      </div>
+      
+      <div class="skill-card">
+        <span class="skill-badge core">Core</span>
+        <i class="fas fa-database"></i>
+        <h3>MongoDB</h3>
+        <p>NoSQL database, document-oriented structure, data modeling, and backend data storage.</p>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="reveal">
+    <div class="section-title">
+      <h2>Featured <span>Projects</span></h2>
+      <p>A selection of projects that showcase my design sense and frontend capabilities.</p>
+      <div class="section-divider"></div>
+    </div>
+    
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1200&auto=format&fit=crop" alt="Finance Management System">
+          <div class="project-overlay">
+            <a href="https://github.com/yeswanth-2807/small-finance-management-system" target="_blank" rel="noopener noreferrer" class="btn-icon" title="Source Code"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">MongoDB</span>
+
+          </div>
+          <h3>Finance Management System</h3>
+          <p>A comprehensive platform tracking income, expenses, and monthly budgets with structured responsive tables and user charts.</p>
+          <div class="project-links">
+            <a href="https://github.com/yeswanth-2807/small-finance-management-system" target="_blank" rel="noopener noreferrer">Code <i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="project-card">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1200&auto=format&fit=crop" alt="AI Government Scheme Detector">
+          <div class="project-overlay">
+            <a href="https://github.com/yeswanth-2807/Schemes-Finder" target="_blank" rel="noopener noreferrer" class="btn-icon" title="Source Code"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">MongoDB</span>
+            <span class="project-tag">Local AI Model</span>
+
+          </div>
+          <h3>AI Government Scheme Detector</h3>
+          <p>Smart search platform recommending relevant social welfare schemes based on age, income brackets, and occupation parameters.</p>
+          <div class="project-links">
+            <a href="https://github.com/yeswanth-2807/Schemes-Finder" target="_blank" rel="noopener noreferrer">Code <i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+      
+      
+      <div class="project-card">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1506521781263-d8422e82f27a?q=80&w=1200&auto=format&fit=crop" alt="Car Parking Website">
+          <div class="project-overlay">
+            <a href="https://github.com/yeswanth-2807" target="_blank" rel="noopener noreferrer" class="btn-icon" title="Source Code"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+          </div>
+          <h3>Car Parking Website</h3>
+          <p>An online slot reservation system featuring an interactive layout grid to select and reserve parking spaces in real-time.</p>
+          <div class="project-links">
+            <a href="https://github.com/yeswanth-2807" target="_blank" rel="noopener noreferrer">Code <i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME SECTION -->
+  <section id="resume" class="reveal">
+    <div class="resume-box">
+      <h2>Check Out My Resume</h2>
+      <p>View details of my academic background, projects, accomplishments, and tech capabilities in a structured format.</p>
+      <a href="yeswanth.pdf" class="btn primary" download>
+        <i class="fas fa-download"></i> Download Resume
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="reveal">
+    <div class="section-title">
+      <h2>Get In <span>Touch</span></h2>
+      <p>Have a question or want to collaborate? Send me a message or connect through social links.</p>
+      <div class="section-divider"></div>
+    </div>
+    
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-card email">
+          <div class="contact-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <div class="contact-details">
+            <h4>Email Address</h4>
+            <p id="email-text">yeswanth4108@gmail.com</p>
+            <a href="mailto:yeswanth4108@gmail.com" class="email-link">Open Client <i class="fas fa-external-link-alt"></i></a>
+            <button class="btn-copy" id="btn-copy-email" title="Copy email address to clipboard">
+              <i class="far fa-copy"></i> Copy
+            </button>
+          </div>
+        </div>
+        
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fab fa-linkedin-in"></i>
+          </div>
+          <div class="contact-details">
+            <h4>LinkedIn Profile</h4>
+            <p>Connect for professional networking</p>
+            <a href="https://www.linkedin.com/in/yeswanth-b" target="_blank" rel="noopener noreferrer">Visit Profile <i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fab fa-github"></i>
+          </div>
+          <div class="contact-details">
+            <h4>GitHub Codebases</h4>
+            <p>Check out my active repositories</p>
+            <a href="https://github.com/yeswanth-2807" target="_blank" rel="noopener noreferrer">Visit Github <i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="contact-form-container">
+        <!-- Interactive Form utilizing Web3Forms for reliable email delivery -->
+        <form class="contact-form" id="contact-form">
+          <!-- Web3Forms Access Key: Replace with your actual key from web3forms.com -->
+          <input type="hidden" name="access_key" value="" id="web3forms-key">
+          
+          <div class="form-group">
+            <label for="contact-name">Your Name</label>
+            <input type="text" id="contact-name" name="name" class="form-control" placeholder="Enter your name" required>
+          </div>
+          <div class="form-group">
+            <label for="contact-email">Email Address</label>
+            <input type="email" id="contact-email" name="email" class="form-control" placeholder="Enter your email" required>
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" class="form-control" placeholder="How can I help you?" required></textarea>
+          </div>
+          
+          <button type="submit" class="btn primary" style="width: 100%;">
+            Send Message <i class="far fa-paper-plane"></i>
+          </button>
+          
+          <div id="form-status" class="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notification Toast -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span>Email copied to clipboard successfully!</span>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <a href="#home" class="footer-logo">
+        <span class="logo-box">YB</span>
+      </a>
+      <div class="footer-socials">
+        <a href="https://github.com/yeswanth-2807" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/yeswanth-b" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:yeswanth4108@gmail.com" class="email-link"><i class="far fa-envelope"></i></a>
+      </div>
+      <p class="footer-copyright">
+        © 2026 Yeswanth B. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

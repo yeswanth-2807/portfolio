@@ -1,0 +1,9 @@
+# NEVER commit this — it contains your API key
+config.js
+
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
